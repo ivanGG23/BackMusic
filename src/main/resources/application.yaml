@@ -1,0 +1,13 @@
+ktor:
+  deployment:
+    port: 3000
+  application:
+    modules:
+      - com.musiccatalog.ApplicationKt.module
+
+database:
+  host: localhost
+  port: 5432
+  name: music_catalog
+  user: postgres
+  password: Elmalo
